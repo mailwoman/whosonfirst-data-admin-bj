@@ -9,6 +9,19 @@
     "geom:bbox":"1.75907,6.75537,1.75907,6.75537",
     "geom:latitude":6.75537,
     "geom:longitude":1.75907,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"2391090",
+    "gn:asciiname":"Honton Dadohoue",
+    "gn:country_code":"BJ",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12382808,
+    "gn:latitude":6.75537,
+    "gn:longitude":1.75907,
+    "gn:modification_date":"2021-12-18",
+    "gn:name":"Honton Dadohoue",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758887 (Dogbo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12382808: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12382808"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012699,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Honton Dadohoue",
     "wof:parent_id":1108758887,
     "wof:placetype":"locality",

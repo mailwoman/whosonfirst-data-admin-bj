@@ -9,6 +9,19 @@
     "geom:bbox":"3.34874,11.87507,3.34874,11.87507",
     "geom:latitude":11.87507,
     "geom:longitude":3.34874,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"7874170",
+    "gn:asciiname":"Monnin",
+    "gn:country_code":"BJ",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13156440,
+    "gn:latitude":11.87507,
+    "gn:longitude":3.34874,
+    "gn:modification_date":"2024-12-17",
+    "gn:name":"Monnin",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758957 (Malanville), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13156440: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13156440"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012712,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Monnin",
     "wof:parent_id":1108758957,
     "wof:placetype":"locality",

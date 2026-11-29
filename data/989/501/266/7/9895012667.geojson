@@ -9,6 +9,18 @@
     "geom:bbox":"2.61667,6.53333,2.61667,6.53333",
     "geom:latitude":6.53333,
     "geom:longitude":2.61667,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Adjarra",
+    "gn:country_code":"BJ",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2395871,
+    "gn:latitude":6.53333,
+    "gn:longitude":2.61667,
+    "gn:modification_date":"2016-12-28",
+    "gn:name":"Adjarra",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758911 (Avrankou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2395871: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2395871"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895012667,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Adjarra",
     "wof:parent_id":1108758911,
     "wof:placetype":"locality",

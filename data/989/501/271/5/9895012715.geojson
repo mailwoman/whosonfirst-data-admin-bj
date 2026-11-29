@@ -9,6 +9,19 @@
     "geom:bbox":"2.16592,11.35152,2.16592,11.35152",
     "geom:latitude":11.35152,
     "geom:longitude":2.16592,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"7668935",
+    "gn:asciiname":"Yinyinrou",
+    "gn:country_code":"BJ",
+    "gn:dem":281,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13589531,
+    "gn:latitude":11.35152,
+    "gn:longitude":2.16592,
+    "gn:modification_date":"2026-02-26",
+    "gn:name":"Yinyinrou",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758967 (Banikoara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13589531: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13589531"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012715,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Yinyinrou",
     "wof:parent_id":1108758967,
     "wof:placetype":"locality",

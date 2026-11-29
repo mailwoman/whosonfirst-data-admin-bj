@@ -9,6 +9,19 @@
     "geom:bbox":"2.19313,7.83334,2.19313,7.83334",
     "geom:latitude":7.83334,
     "geom:longitude":2.19313,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"8260648",
+    "gn:asciiname":"Modji",
+    "gn:country_code":"BJ",
+    "gn:dem":201,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12276958,
+    "gn:latitude":7.83334,
+    "gn:longitude":2.19313,
+    "gn:modification_date":"2021-08-21",
+    "gn:name":"Modji",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758925 (Dassa-Zoume), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12276958: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12276958"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012690,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Modji",
     "wof:parent_id":1108758925,
     "wof:placetype":"locality",
