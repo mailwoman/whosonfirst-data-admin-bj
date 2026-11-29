@@ -9,6 +9,19 @@
     "geom:bbox":"2.12855,6.39324,2.12855,6.39324",
     "geom:latitude":6.39324,
     "geom:longitude":2.12855,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"7668936",
+    "gn:asciiname":"Dekouenou",
+    "gn:country_code":"BJ",
+    "gn:dem":68,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440151,
+    "gn:latitude":6.39324,
+    "gn:longitude":2.12855,
+    "gn:modification_date":"2022-02-20",
+    "gn:name":"D\u00e9kou\u00e9nou",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421174729 (Ouidah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440151: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440151"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012703,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"D\u00e9kou\u00e9nou",
     "wof:parent_id":421174729,
     "wof:placetype":"locality",

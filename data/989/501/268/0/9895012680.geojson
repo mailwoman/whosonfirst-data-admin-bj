@@ -9,6 +9,19 @@
     "geom:bbox":"1.93514,6.71221,1.93514,6.71221",
     "geom:latitude":6.71221,
     "geom:longitude":1.93514,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"8335019",
+    "gn:asciiname":"Medessedji",
+    "gn:country_code":"BJ",
+    "gn:dem":26,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12225428,
+    "gn:latitude":6.71221,
+    "gn:longitude":1.93514,
+    "gn:modification_date":"2021-04-03",
+    "gn:name":"M\u00e9d\u00e9ss\u00e8dji",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758893 (Bopa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12225428: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12225428"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012680,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"M\u00e9d\u00e9ss\u00e8dji",
     "wof:parent_id":1108758893,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"2.13023,6.40218,2.13023,6.40218",
     "geom:latitude":6.40218,
     "geom:longitude":2.13023,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"7668936",
+    "gn:asciiname":"Ouesse",
+    "gn:country_code":"BJ",
+    "gn:dem":68,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440150,
+    "gn:latitude":6.40218,
+    "gn:longitude":2.13023,
+    "gn:modification_date":"2022-02-20",
+    "gn:name":"Ou\u00e8ss\u00e8",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421174729 (Ouidah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440150"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012702,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Ou\u00e8ss\u00e8",
     "wof:parent_id":421174729,
     "wof:placetype":"locality",

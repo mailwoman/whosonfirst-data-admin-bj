@@ -9,7 +9,20 @@
     "geom:bbox":"2.1441,6.50302,2.1441,6.50302",
     "geom:latitude":6.50302,
     "geom:longitude":2.1441,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"7668938",
+    "gn:asciiname":"Tori-Bossito",
+    "gn:country_code":"BJ",
+    "gn:dem":41,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2391101,
+    "gn:latitude":6.50302,
+    "gn:longitude":2.1441,
+    "gn:modification_date":"2023-11-29",
+    "gn:name":"Tori-Bossito",
     "gn:population":14844,
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758873 (Tori-Bossito), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2391101: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2391101"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895012662,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Tori-Bossito",
     "wof:parent_id":1108758873,
     "wof:placetype":"locality",

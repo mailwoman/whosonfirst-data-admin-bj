@@ -9,6 +9,19 @@
     "geom:bbox":"1.4814,10.6603,1.4814,10.6603",
     "geom:latitude":10.6603,
     "geom:longitude":1.4814,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"7874157",
+    "gn:asciiname":"Mako",
+    "gn:country_code":"BJ",
+    "gn:dem":377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12954391,
+    "gn:latitude":10.6603,
+    "gn:longitude":1.4814,
+    "gn:modification_date":"2024-08-07",
+    "gn:name":"Mako",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758871 (Toucountouna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12954391: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12954391"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012711,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Mako",
     "wof:parent_id":1108758871,
     "wof:placetype":"locality",

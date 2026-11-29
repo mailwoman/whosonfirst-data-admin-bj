@@ -9,6 +9,19 @@
     "geom:bbox":"3.1844,11.8135,3.1844,11.8135",
     "geom:latitude":11.8135,
     "geom:longitude":3.1844,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"7874170",
+    "gn:asciiname":"Soumbey Gourou",
+    "gn:country_code":"BJ",
+    "gn:dem":220,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12534871,
+    "gn:latitude":11.8135,
+    "gn:longitude":3.1844,
+    "gn:modification_date":"2023-06-06",
+    "gn:name":"Soumbey Gourou",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758957 (Malanville), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12534871: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12534871"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012709,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Soumbey Gourou",
     "wof:parent_id":1108758957,
     "wof:placetype":"locality",

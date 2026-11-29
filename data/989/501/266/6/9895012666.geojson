@@ -9,6 +9,19 @@
     "geom:bbox":"1.97373,7.06764,1.97373,7.06764",
     "geom:latitude":7.06764,
     "geom:longitude":1.97373,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"8260653",
+    "gn:asciiname":"Agbangnizoun",
+    "gn:country_code":"BJ",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2395816,
+    "gn:latitude":7.06764,
+    "gn:longitude":1.97373,
+    "gn:modification_date":"2018-05-22",
+    "gn:name":"Agbangnizoun",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758921 (Agbangnizoun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2395816: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2395816"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012666,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Agbangnizoun",
     "wof:parent_id":1108758921,
     "wof:placetype":"locality",

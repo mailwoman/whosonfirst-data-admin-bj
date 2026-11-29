@@ -9,6 +9,19 @@
     "geom:bbox":"1.14775,10.76376,1.14775,10.76376",
     "geom:latitude":10.76376,
     "geom:longitude":1.14775,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"7874158",
+    "gn:asciiname":"Kopenedi",
+    "gn:country_code":"BJ",
+    "gn:dem":229,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493388,
+    "gn:latitude":10.76376,
+    "gn:longitude":1.14775,
+    "gn:modification_date":"2022-08-11",
+    "gn:name":"Kopenedi",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758833 (Materi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493388: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493388"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012705,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Kopenedi",
     "wof:parent_id":1108758833,
     "wof:placetype":"locality",

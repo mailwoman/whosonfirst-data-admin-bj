@@ -9,6 +9,19 @@
     "geom:bbox":"2.20536,11.35971,2.20536,11.35971",
     "geom:latitude":11.35971,
     "geom:longitude":2.20536,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"7668935",
+    "gn:asciiname":"Mekrou",
+    "gn:country_code":"BJ",
+    "gn:dem":291,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13589534,
+    "gn:latitude":11.35971,
+    "gn:longitude":2.20536,
+    "gn:modification_date":"2026-02-26",
+    "gn:name":"M\u00e9krou",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758967 (Banikoara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13589534: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13589534"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012718,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"M\u00e9krou",
     "wof:parent_id":1108758967,
     "wof:placetype":"locality",

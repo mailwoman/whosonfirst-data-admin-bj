@@ -9,6 +9,19 @@
     "geom:bbox":"2.47349,6.60807,2.47349,6.60807",
     "geom:latitude":6.60807,
     "geom:longitude":2.47349,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"7668900",
+    "gn:asciiname":"Ouezoume",
+    "gn:country_code":"BJ",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233316,
+    "gn:latitude":6.60807,
+    "gn:longitude":2.47349,
+    "gn:modification_date":"2021-05-01",
+    "gn:name":"Ou\u00e9zoum\u00e9",
+    "gn:timezone":"Africa/Porto-Novo",
     "iso:country":"BJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758909 (Dangbo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233316: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233316"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012685,
-    "wof:lastmodified":1795735105,
+    "wof:lastmodified":1795932378,
     "wof:name":"Ou\u00e9zoum\u00e9",
     "wof:parent_id":1108758909,
     "wof:placetype":"locality",
